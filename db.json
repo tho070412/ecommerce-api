@@ -32,6 +32,6 @@
       "stock": 12,
       "imagen": "https://www.sportline.com.co/media/catalog/product/h/q/hq6353-1-footwear-photography-side_lateral_center_view-transparent.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=&width=&canvas=:&format=jpeg"
     }
-  ],
-  "$schema": "./node_modules/json-server/schema.json"
+  ]
+  
 }
